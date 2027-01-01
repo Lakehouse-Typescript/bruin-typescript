@@ -3,7 +3,7 @@ import { resolve } from 'node:path'
 import type { RunOptions } from './run.js'
 import type { Variables } from './types.js'
 
-export const help = `bruin-ts <command> [path] [options]
+export const help = `Usage: bruin-ts <command> [path] [options]
 
   init [duckdb] <path>    Create a runnable orders pipeline in an empty folder
   validate [path]         Check definitions and bind SQL locally (--fast for syntax only)
@@ -15,6 +15,8 @@ export const help = `bruin-ts <command> [path] [options]
   unit-test [path]        Run SQL transformations on isolated fixtures
   query [path] -q SQL     Query the configured DuckDB database
   version                 Print the installed version
+  -h, --help              Show command help
+  -v, --version           Print the installed version
 
 Path defaults to the current directory. Paths can point to an asset or pipeline file.
   -e, --environment NAME    --config-file FILE        --database FILE
