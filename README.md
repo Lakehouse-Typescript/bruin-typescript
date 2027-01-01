@@ -81,7 +81,7 @@ try {
 }
 ```
 
-The planner finds the dependency on `orders` in the SQL. Each DuckDB asset runs in a transaction. A blocking check failure rolls back that asset and leaves its previous table available to readers. Independent branches can finish.
+The planner finds the dependency on `orders` in the SQL. Each DuckDB asset runs in a transaction and publishes its table once all blocking checks pass. If a check triggers a rollback, readers keep the previous table and independent branches can finish.
 
 ## Connect the Lakehouse packages
 
