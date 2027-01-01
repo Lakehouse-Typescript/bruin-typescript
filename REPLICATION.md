@@ -1,5 +1,7 @@
 # Replication assets
 
+[Project overview](README.md) · [Quick start](README.md#run-an-orders-pipeline) · [CLI](README.md#run-the-local-cli) · [Features](FEATURES.md) · [Guide](GUIDE.md)
+
 The [orders example](examples/replication.mjs) uses Sling to load JSON Lines into SQLite, OLake to merge
 incremental changes into Iceberg, and Sling to export the current orders. Install the three packages together
 and run the example from the application directory.

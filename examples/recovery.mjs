@@ -57,7 +57,7 @@ function checkpointedOrders(root, events) {
                 JSON.stringify(row),
               )
             }
-            // The row and receipt commit together. Recovery can return the same receipt without another write.
+            // The row and receipt commit together. Recovery reuses the saved receipt and keeps the write count unchanged.
             const effect = await publishSqlite(db, delivery, () =>
               upsert.run(row.id, row.revision, row.city, row.cents),
             )

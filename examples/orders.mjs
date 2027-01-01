@@ -1,3 +1,5 @@
+// Run `npm run demo` from the repository root.
+
 import assert from 'node:assert/strict'
 import { fileURLToPath } from 'node:url'
 import { DuckDBExecutor, loadPipeline, runPipeline } from 'bruin-typescript'

@@ -2,7 +2,7 @@
 
 Build and run data pipelines from Bruin project files or TypeScript. Load files into DuckDB, transform them with SQL, check the results, and send run events to an OpenLineage consumer. Use the same pipeline from a terminal or a Node.js process.
 
-Node.js 22.18+ · ESM · [Quick start](#run-an-orders-pipeline) · [Install from source](#install-from-source) · [Guide](GUIDE.md) · [Compatibility](FEATURES.md) · [Replication](REPLICATION.md) · [Apache 2.0](LICENSE)
+Node.js 22.18+ · ESM · [Quick start](#run-an-orders-pipeline) · [Install from source](#install-from-source) · [CLI](#run-the-local-cli) · [Guide](GUIDE.md) · [Compatibility](FEATURES.md) · [Replication](REPLICATION.md) · [Apache 2.0](LICENSE)
 
 ## Run an orders pipeline
 
@@ -36,6 +36,17 @@ node dist/cli.js query shop -q 'SELECT * FROM analytics.report'
 Use `npm run demo` for the [in-memory version](examples/orders.mjs).
 
 ## Install from source
+
+### Run the local CLI
+
+After `npm install` and `npm run build` in the repository root, use these commands to see the options and version for `bruin-ts`.
+
+```sh
+npm run --silent cli -- --help
+npm run --silent cli -- --version
+```
+
+### Test the npm archive
 
 From the repository root, build the package and try it in a temporary project.
 

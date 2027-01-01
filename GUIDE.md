@@ -1,5 +1,9 @@
 # Running pipelines
 
+[Project overview](README.md) · [Quick start](README.md#run-an-orders-pipeline) · [CLI](README.md#run-the-local-cli) · [Features](FEATURES.md)
+
+[Inspect the plan](#inspect-the-plan) · [Configure storage](#configure-storage) · [Run and inspect results](#run-and-inspect-results) · [Update a time range](#update-a-time-range) · [Recover a regular run](#recover-a-regular-run) · [Add an executor](#add-an-executor)
+
 The [orders project](examples/orders) is a working starting point. Run `bruin-ts init duckdb shop` with the installed package, or use `node dist/cli.js` in a built checkout. Each example below runs from the parent of `shop`.
 
 ## Inspect the plan

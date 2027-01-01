@@ -1,5 +1,7 @@
 # Compatibility and verification
 
+[Project overview](README.md) · [Quick start](README.md#run-an-orders-pipeline) · [CLI](README.md#run-the-local-cli) · [Guide](GUIDE.md)
+
 Bruin TypeScript runs a local subset of the [Bruin project format](https://github.com/bruin-data/bruin). The TypeScript API and `bruin-ts` command share a parser, planner and scheduler. Node.js hosts the scheduler, and DuckDB executes local SQL. Applications can supply additional executors and decide when to start a run.
 
 ## Project files
