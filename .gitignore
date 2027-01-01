@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+*.tgz
+*.duckdb
+*.duckdb.wal
+*.db
+*.db.wal
+logs/
+.env
+.bruin.yml
+.bruin.yaml

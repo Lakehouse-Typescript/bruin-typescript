@@ -1,0 +1,85 @@
+{
+  "name": "bruin-typescript",
+  "version": "0.1.0",
+  "description": "Plan and run Bruin data pipelines in TypeScript with embedded DuckDB, quality checks and OpenLineage.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lakehouse-Typescript/bruin-typescript.git"
+  },
+  "homepage": "https://github.com/Lakehouse-Typescript/bruin-typescript#readme",
+  "bugs": {
+    "url": "https://github.com/Lakehouse-Typescript/bruin-typescript/issues"
+  },
+  "license": "Apache-2.0",
+  "type": "module",
+  "keywords": [
+    "bruin",
+    "data-pipelines",
+    "duckdb",
+    "openlineage",
+    "etl",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "bruin-ts": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "examples/*.mjs",
+    "examples/orders/pipeline.yml",
+    "examples/orders/assets/*.asset.yml",
+    "examples/orders/assets/*.csv",
+    "examples/orders/assets/*.sql",
+    "examples/orders/macros/*.sql",
+    "LICENSE",
+    "NOTICE",
+    "README.md",
+    "GUIDE.md",
+    "REPLICATION.md",
+    "FEATURES.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test --test-concurrency=4 \"test/*.test.mjs\"",
+    "test:package": "node scripts/package.mjs",
+    "test:streaming": "npm run build && tsc -p test/integration/tsconfig.json && node --test --test-timeout=60000 test/integration/streaming.test.mjs",
+    "lint": "oxlint src test scripts examples",
+    "format": "prettier --write src test scripts examples",
+    "format:check": "prettier --check src test scripts examples",
+    "demo": "npm run build && node examples/orders.mjs",
+    "prepack": "npm run build",
+    "test:upstream": "npm run build && node scripts/upstream.mjs",
+    "coverage": "npm run build && node --experimental-test-coverage --test-coverage-include=\"dist/*.js\" --test-concurrency=4 --test \"test/*.test.mjs\"",
+    "check": "npm run format:check && npm run lint && npm test && npm run test:package"
+  },
+  "dependencies": {
+    "@duckdb/node-api": ">=2.0.1-r.1",
+    "@js-temporal/polyfill": ">=0.5",
+    "ajv": ">=8",
+    "cron-parser": ">=5",
+    "deequ-typescript": ">=0.1.0",
+    "minijinja-js": ">=3.1",
+    "openlineage": ">=0.3.0",
+    "yaml": ">=2.6"
+  },
+  "devDependencies": {
+    "@types/node": ">=22.15",
+    "oxlint": ">=1.95",
+    "prettier": ">=3",
+    "typescript": ">=5.8"
+  }
+}

@@ -1,0 +1,6 @@
+id,city,cents,status
+1,Berlin,1250,paid
+2,Paris,900,refunded
+3,Oslo,225,paid
+4,Berlin,350,paid
+5,Oslo,75,paid
