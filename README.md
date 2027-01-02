@@ -100,6 +100,6 @@ The planner finds the dependency on `orders` in the SQL. Each DuckDB asset runs 
 | --- | --- |
 | [Deequ and OpenLineage](examples/integrations.mjs) | Deequ verifies the IDs and amounts before revenue runs. Lineage events include the outcomes. |
 | [Sling and OLake](examples/replication.mjs) | Load SQLite, merge revisions into Iceberg and export a report. A replay writes zero additional rows. |
-| [Lakecheckpoints and Lakereplay](examples/recovery.mjs) | Lose four acknowledgements, reopen the checkpoint store, reuse receipts and verify the corrected totals in DuckDB. |
+| [LakeFlow checkpoints and replay](examples/recovery.mjs) | Lose four acknowledgements, reopen the checkpoint store, reuse receipts and verify the corrected totals in DuckDB. |
 
 The [guide](GUIDE.md) covers the optional packages, executor registration, selection, backfills and recovery. This is an independent TypeScript implementation of the [Bruin project format](https://github.com/bruin-data/bruin). The [compatibility guide](FEATURES.md) describes the local execution model and the upstream examples used for verification.

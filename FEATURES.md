@@ -65,7 +65,7 @@ The optional native tests run when the corresponding packages resolve in the che
 npm install --no-save --package-lock=false --install-links=false --ignore-scripts \
   ../airbyte-typescript ../dbt-typescript ../olake-typescript \
   ../sling-typescript ../transferia-typescript \
-  ../lakecheckpoints-typescript ../lakereplay-typescript
+  ../lakeflow-typescript
 npm test
 node examples/replication.mjs
 node examples/recovery.mjs

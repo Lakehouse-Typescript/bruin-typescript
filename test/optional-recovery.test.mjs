@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import test from 'node:test'
 import { optional } from './optional.mjs'
 
-const dependencies = { ...optional('lakecheckpoints'), ...optional('lakereplay') }
+const dependencies = { ...optional('lakeflow/checkpoints'), ...optional('lakeflow/replay') }
 
 test(
   'lost order acknowledgements reuse receipts and preserve the corrected DuckDB rollup',

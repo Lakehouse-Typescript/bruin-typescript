@@ -4,9 +4,9 @@ import { tmpdir } from 'node:os'
 import { join } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
 import { definePipeline, DuckDBExecutor, runPipeline } from 'bruin-typescript'
-import { openWriter, publishFile, publishSqlite, readCheckpoint } from 'lakecheckpoints'
-import { SqliteStore } from 'lakecheckpoints/sqlite'
-import { checkHistory, createPlan, runCheckpointReplay } from 'lakereplay'
+import { openWriter, publishFile, publishSqlite, readCheckpoint } from 'lakeflow/checkpoints'
+import { SqliteStore } from 'lakeflow/checkpoints/sqlite'
+import { checkHistory, createPlan, runCheckpointReplay } from 'lakeflow/replay'
 
 const orders = [
   { id: 1, revision: 1, city: 'Berlin', cents: 500 },

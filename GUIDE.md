@@ -177,7 +177,7 @@ Use a YAML asset with `type: input_file` and `parameters: {path: assets/orders.c
 | `airbyte-typescript` | `airbyteExecutor(runLocalSync, configure)` |
 | `dbt-typescript` | `dbtExecutor(DbtRunner, command, onOutput)` |
 | `sling-typescript`, `olake-typescript`, `transferia-typescript` | [Replication settings, stores and metrics](REPLICATION.md) |
-| `lakecheckpoints` and `lakereplay` | [Replay duplicate deliveries and lost replies](examples/recovery.mjs) |
+| `lakeflow/checkpoints` and `lakeflow/replay` | [Replay duplicate deliveries and lost replies](examples/recovery.mjs) |
 
 The core package includes Deequ and OpenLineage. Install the other packages you use alongside this library. Each optional adapter takes the runner from your application, so the application controls the connector version and configuration.
 
